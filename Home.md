@@ -4,3 +4,5 @@ https://luminousmen.com/post/hadoop-yarn-spark
 
 https://www.dezyre.com/article/how-data-partitioning-in-spark-helps-achieve-more-parallelism/297
 
+https://dzone.com/articles/how-spark-internally-executes-a-program
+
