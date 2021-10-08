@@ -10,3 +10,5 @@ https://www.edureka.co/blog/spark-architecture/
 
 https://medium.com/@psnayak90/spark-architecture-internal-working-few-insights-on-internal-working-of-spark-a357a5248367
 
+Run spark locally : https://www.google.co.in/search?q=how+to+run+spark+job+in+local+mode&ei=1B5gYZG7ONbbz7sPp6GYqA8&oq=how+to+run+spark+job+in+local+mode&gs_lcp=Cgdnd3Mtd2l6EAEYATIGCAAQFhAeMgYIABAWEB46DggAEOoCEI8BEIwDEOUCOg4ILhDqAhCPARCMAxDlAjoFCAAQkQI6CwgAEIAEELEDEIMBOhEILhCABBCxAxCDARDHARCjAjoICAAQgAQQsQM6CAguEIAEELEDOggIABCxAxCDAToECAAQQzoHCAAQsQMQQzoICC4QsQMQgwE6BQgAELEDOgUIABCABDoFCC4QgARKBAhBGABQyfmBBljZqIIGYNXSggZoAXACeAKAAd0GiAHxO5IBDjAuMTUuNC4zLjEuMi4ymAEAoAEBsAEKwAEB&sclient=gws-wiz
+
