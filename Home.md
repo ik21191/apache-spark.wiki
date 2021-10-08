@@ -6,3 +6,5 @@ https://www.dezyre.com/article/how-data-partitioning-in-spark-helps-achieve-more
 
 https://dzone.com/articles/how-spark-internally-executes-a-program
 
+https://www.edureka.co/blog/spark-architecture/
+
