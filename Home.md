@@ -16,5 +16,7 @@ Spark Driver and executor: https://blog.knoldus.com/understanding-the-working-of
 
 DAG and Physical plan: https://www.tutorialkart.com/apache-spark/dag-and-physical-execution-plan/
 
+RDD, DataFrame and Dataset: https://databricks.com/blog/2016/07/14/a-tale-of-three-apache-spark-apis-rdds-dataframes-and-datasets.html
+
 Run spark locally : https://www.google.co.in/search?q=how+to+run+spark+job+in+local+mode&ei=1B5gYZG7ONbbz7sPp6GYqA8&oq=how+to+run+spark+job+in+local+mode&gs_lcp=Cgdnd3Mtd2l6EAEYATIGCAAQFhAeMgYIABAWEB46DggAEOoCEI8BEIwDEOUCOg4ILhDqAhCPARCMAxDlAjoFCAAQkQI6CwgAEIAEELEDEIMBOhEILhCABBCxAxCDARDHARCjAjoICAAQgAQQsQM6CAguEIAEELEDOggIABCxAxCDAToECAAQQzoHCAAQsQMQQzoICC4QsQMQgwE6BQgAELEDOgUIABCABDoFCC4QgARKBAhBGABQyfmBBljZqIIGYNXSggZoAXACeAKAAd0GiAHxO5IBDjAuMTUuNC4zLjEuMi4ymAEAoAEBsAEKwAEB&sclient=gws-wiz
 
